@@ -8,7 +8,6 @@ Backend developer (PHP / Symfony), building web apps commercially since 2020. Mo
 
 - [Faultline](https://github.com/Tolemak/faultline): self-hosted error tracker speaking the Sentry protocol, so apps keep the official SDKs. My own apps report to it. Symfony 8, PostgreSQL, Messenger. [demo](https://faultline-demo.tolemak.pl/demo)
 - [CryptoPulse](https://github.com/Tolemak/CryptoPulse_BackendDemo): Symfony + Redis API that takes the median crypto price from Binance, Kraken and Coinbase and sends webhook alerts. [demo](https://crypto-pulse.tolemak.pl/)
-- [Mathema](https://github.com/Tolemak/mathema): math practice in React; the Express + SQLite API scores rounds itself instead of trusting the browser. [demo](https://mathema.tolemak.pl/)
 - [Shared CI](https://github.com/Tolemak/.github): reusable GitHub Actions workflows used by the projects above, covering lint, static analysis, tests and an 80% coverage gate; Faultline uses only the quality gate.
 - [kamil-galkowski.pl](https://kamil-galkowski.pl): my site, React + Three.js.
 
